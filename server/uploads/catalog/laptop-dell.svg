@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Dell laptop">
+  <rect width="900" height="675" fill="#f0fdfa"/>
+  <rect x="184" y="141" width="532" height="328" rx="25" fill="#0f172a"/>
+  <rect x="217" y="175" width="466" height="257" rx="12" fill="#10b981"/>
+  <path d="M143 505h614l62 70H81z" fill="#334155"/>
+  <path d="M248 523h404l25 27H223z" fill="#94a3b8"/>
+  <circle cx="450" cy="304" r="74" fill="#ccfbf1"/>
+  <text x="450" y="324" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#047857">DELL</text>
+</svg>

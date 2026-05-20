@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Nothing phone">
+  <rect width="900" height="675" fill="#f1f5f9"/>
+  <rect x="318" y="82" width="264" height="512" rx="44" fill="#18181b"/>
+  <rect x="341" y="119" width="218" height="438" rx="26" fill="#f8fafc"/>
+  <circle cx="450" cy="337" r="105" fill="none" stroke="#0f172a" stroke-width="18"/>
+  <circle cx="450" cy="337" r="52" fill="none" stroke="#94a3b8" stroke-width="14"/>
+  <circle cx="512" cy="174" r="22" fill="#0f172a"/>
+  <text x="450" y="536" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0f172a">NOTHING</text>
+</svg>

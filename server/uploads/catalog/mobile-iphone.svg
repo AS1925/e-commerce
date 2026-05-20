@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="iPhone">
+  <rect width="900" height="675" fill="#f8fafc"/>
+  <rect x="319" y="79" width="262" height="518" rx="52" fill="#111827"/>
+  <rect x="342" y="114" width="216" height="449" rx="34" fill="#a78bfa"/>
+  <rect x="410" y="101" width="80" height="24" rx="12" fill="#111827"/>
+  <circle cx="500" cy="172" r="23" fill="#312e81"/>
+  <circle cx="500" cy="236" r="23" fill="#312e81"/>
+  <text x="450" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="700" fill="#faf5ff">iPhone</text>
+</svg>

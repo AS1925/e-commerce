@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="HP laptop">
+  <rect width="900" height="675" fill="#eef2ff"/>
+  <rect x="177" y="133" width="546" height="334" rx="28" fill="#1e293b"/>
+  <rect x="211" y="169" width="478" height="262" rx="13" fill="#2563eb"/>
+  <path d="M132 506h636l70 72H62z" fill="#475569"/>
+  <path d="M266 524h368l28 28H238z" fill="#94a3b8"/>
+  <circle cx="450" cy="300" r="72" fill="#dbeafe"/>
+  <text x="450" y="319" text-anchor="middle" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#1d4ed8">hp</text>
+</svg>

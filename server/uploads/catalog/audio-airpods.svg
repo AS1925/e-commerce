@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="AirPods">
+  <rect width="900" height="675" fill="#f8fafc"/>
+  <rect x="264" y="154" width="123" height="247" rx="61" fill="#e2e8f0"/>
+  <rect x="513" y="154" width="123" height="247" rx="61" fill="#e2e8f0"/>
+  <rect x="308" y="348" width="52" height="194" rx="26" fill="#cbd5e1"/>
+  <rect x="540" y="348" width="52" height="194" rx="26" fill="#cbd5e1"/>
+  <circle cx="344" cy="252" r="18" fill="#94a3b8"/>
+  <circle cx="556" cy="252" r="18" fill="#94a3b8"/>
+  <text x="450" y="604" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#475569">AirPods Pro</text>
+</svg>

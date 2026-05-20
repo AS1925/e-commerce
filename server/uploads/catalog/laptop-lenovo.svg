@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="Lenovo laptop">
+  <rect width="900" height="675" fill="#fff1f2"/>
+  <rect x="176" y="138" width="548" height="333" rx="28" fill="#111827"/>
+  <rect x="211" y="174" width="478" height="259" rx="12" fill="#ef4444"/>
+  <path d="M127 508h646l66 72H61z" fill="#374151"/>
+  <path d="M270 526h360l28 28H242z" fill="#9ca3af"/>
+  <text x="450" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="700" fill="#fff1f2">Lenovo</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-label="ASUS laptop">
+  <rect width="900" height="675" fill="#e8f4f8"/>
+  <rect x="188" y="143" width="524" height="326" rx="26" fill="#172033"/>
+  <rect x="220" y="176" width="460" height="258" rx="12" fill="#0ea5b7"/>
+  <path d="M142 502h616l64 72H78z" fill="#334155"/>
+  <path d="M221 520h458l22 26H199z" fill="#64748b"/>
+  <circle cx="450" cy="485" r="8" fill="#cbd5e1"/>
+  <text x="450" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#ecfeff">ASUS</text>
+</svg>
